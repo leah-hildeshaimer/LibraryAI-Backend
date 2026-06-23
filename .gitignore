@@ -1,0 +1,17 @@
+# סודות - לא לעלות לGitHub!
+**/appsettings.json
+
+# Build results
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Packages
+packages/
+
+
+**/appsettings*.json
